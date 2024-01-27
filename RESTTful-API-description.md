@@ -137,7 +137,7 @@ The server exposes Web API endpoints for user authentication, enabling the web a
 When the web app sends a message, the server processes the message data received through the Web API, stores it in the database, and serves it to the recipient when requested. Message retrieval and submission are done through Web API endpoints.
 ### Real-time Communication: 
 The server uses WebSockets or a similar technology through the Web API to establish and maintain connections with web clients, allowing for real-time communication and immediate delivery of new messages.
-### Contact Management: 
+#### Contact Management: 
 The server provides Web API endpoints for managing user contacts, allowing the web app to perform operations such as adding, removing, or updating contact information.
 
 
