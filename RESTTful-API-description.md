@@ -107,35 +107,35 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ---
 
-## Client: Web-Based Messaging Application
+### Client: Web-Based Messaging Application
 
-### Functionality: 
+#### Functionality: 
 The web-based messaging application enables users to send and receive messages, participate in group chats, and manage their contacts using a web browser.
 
 How it uses the Web API:
 
-### User Authentication: 
+#### User Authentication: 
 The web app utilizes the Web API for user authentication, ensuring secure access to the messaging service. Users log in through the web app, and the authentication details are verified by the backend server through the Web API.
 
-### Message Interaction: 
+#### Message Interaction: 
 When a user sends a message, the web app communicates with the backend server via the Web API to submit the message data. Similarly, when a user wants to view their messages or check for new ones, the web app uses the Web API to request and receive the relevant message data from the server.
-### Real-time Updates: 
+#### Real-time Updates: 
 Through the Web API, the web app establishes and maintains a WebSocket connection with the backend server to receive real-time updates on new messages, ensuring an interactive and responsive user experience.
-### Contact Management: 
+#### Contact Management: 
 The web app uses the Web API to manage user contacts, such as adding or removing contacts, retrieving contact lists, and updating contact information.
 
-## Service: Backend Chat Server
+### Service: Backend Chat Server
 
-### Functionality: 
+#### Functionality: 
 The backend chat server is responsible for managing user accounts, storing and retrieving messages, handling real-time communication, and providing a reliable infrastructure for the web-based chat application.
 
 How it uses the Web API:
-### User Authentication: 
+#### User Authentication: 
 The server exposes Web API endpoints for user authentication, enabling the web app to securely authenticate users during the login process.
 
-### Message Processing: 
+#### Message Processing: 
 When the web app sends a message, the server processes the message data received through the Web API, stores it in the database, and serves it to the recipient when requested. Message retrieval and submission are done through Web API endpoints.
-### Real-time Communication: 
+#### Real-time Communication: 
 The server uses WebSockets or a similar technology through the Web API to establish and maintain connections with web clients, allowing for real-time communication and immediate delivery of new messages.
 #### Contact Management: 
 The server provides Web API endpoints for managing user contacts, allowing the web app to perform operations such as adding, removing, or updating contact information.
