@@ -91,11 +91,23 @@ The database for this API encompasses key tables:
 **Chats:** Links users or groups to their message histories, maintaining individual chat records.
 
 
-## Database Selection
+# Technologies Used
+### Nest.js
+Nest.js is selected as the primary backend framework. Known for its efficiency and scalability, it provides a robust structure for building server-side applications. Its compatibility with TypeScript enhances code reliability and maintainability.
 
-For this chat application, a real-time, scalable database is crucial. We will use MongoDB as it is well-suited for this purpose. Its flexibility in handling diverse data formats, scalability, and performance in managing real-time data make it ideal. MongoDB's schema-less nature allows for easy modification of data structures, essential for the dynamic requirements of chat applications. Additionally, it supports large volumes of data and complex queries, which are typical in chat applications with extensive user interactions and message histories.
+### React.js
+For the frontend, React.js is used for its ability to create dynamic and responsive user interfaces. Its component-based architecture allows for efficient development and easy maintenance of the application's UI.
 
-Integrating MongoDB with Node.js and React further enhances the system's efficiency, ensuring seamless data flow and user experience. This combination provides a robust foundation for a high-performance chat application capable of supporting a wide range of features and a growing user base.
+### WebSockets
+WebSockets are crucial for enabling real-time bi-directional communication between clients and servers. This technology is essential for implementing features like instant messaging and live notifications in the chat application.
+
+### RabbitMQ
+RabbitMQ is employed as a message broker to handle communication between different services in a decoupled manner. It ensures reliable message delivery and is instrumental in managing the asynchronous communication needs of the application.
+
+### MongoDB
+MongoDB, a NoSQL database, is the chosen database for its schema-less nature, allowing flexibility in data storage. It excels in handling large volumes of unstructured data, which is typical in chat applications.
+
+This combination of technologies — Nest.js, React.js, WebSockets, RabbitMQ, and MongoDB — provides a solid foundation for a high-performance, scalable, and efficient chat application.
 
 ---
 
