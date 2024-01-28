@@ -64,20 +64,21 @@ A really short version of an overview for the RESTful Web API could be:
 
 :pencil2: _Write your description here_
 
+# Overview of the Chat Application Web API
 ## Introduction to the API
 The chat application Web API is a sophisticated platform designed to facilitate real-time and asynchronous messaging. This API is essential for implementing features like one-to-one chats, group chats, and real-time notifications. It serves as a vital component within a broader digital communication ecosystem.
 
-# Core Functionalities
+## Core Functionalities
 The API's primary functions include managing user profiles, handling message transmissions, overseeing group chats, and implementing real-time notifications. It enables users to engage in private or group conversations seamlessly and ensures timely updates on chat activities.
 
-**# Architecture and Integration**
+# Architecture and Integration
 ## System Architecture
 Built on Node.js for the backend, this API excels in managing real-time data and handling concurrent connections. The frontend is developed using React, providing a dynamic and user-friendly interface. The architecture is scalable and robust, catering to an increasing user base and data volume.
 
 ## Integration in Larger Systems
 The API is designed for flexible integration into various platforms, making it a versatile component for diverse systems. In corporate environments, it could enhance collaboration tools, while in educational settings, it could be linked with learning management systems to facilitate interactions.
 
-**# Database Design and Main Entities**
+# Database Design and Main Entities
 ## Database Entities
 The database for this API encompasses key tables:
 
@@ -86,7 +87,7 @@ The database for this API encompasses key tables:
 **Groups:** Holds information about chat groups, including names, member lists, and settings.
 **Chats:** Links users or groups to their message histories, maintaining individual chat records.
 
-**# Database Selection**
+## Database Selection
 For this chat application, a real-time, scalable database is crucial. We will use MongoDB as it is well-suited for this purpose. Its flexibility in handling diverse data formats, scalability, and performance in managing real-time data make it ideal. MongoDB's schema-less nature allows for easy modification of data structures, essential for the dynamic requirements of chat applications. Additionally, it supports large volumes of data and complex queries, which are typical in chat applications with extensive user interactions and message histories.
 
 Integrating MongoDB with Node.js and React further enhances the system's efficiency, ensuring seamless data flow and user experience. This combination provides a robust foundation for a high-performance chat application capable of supporting a wide range of features and a growing user base.
