@@ -83,9 +83,13 @@ The API is designed for flexible integration into various platforms, making it a
 The database for this API encompasses key tables:
 
 **Users:** Contains user details like usernames, passwords, and profile information.
+
 **Messages:** Stores message content, sender and receiver details, timestamps, and read/unread status.
+
 **Groups:** Holds information about chat groups, including names, member lists, and settings.
+
 **Chats:** Links users or groups to their message histories, maintaining individual chat records.
+
 
 ## Database Selection
 For this chat application, a real-time, scalable database is crucial. We will use MongoDB as it is well-suited for this purpose. Its flexibility in handling diverse data formats, scalability, and performance in managing real-time data make it ideal. MongoDB's schema-less nature allows for easy modification of data structures, essential for the dynamic requirements of chat applications. Additionally, it supports large volumes of data and complex queries, which are typical in chat applications with extensive user interactions and message histories.
