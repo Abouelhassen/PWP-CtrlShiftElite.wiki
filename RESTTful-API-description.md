@@ -1,9 +1,9 @@
 # Important information for Deadline 1
 
-
-:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 1** *(see course information at [Lovelace](http://lovelace.oulu.fi/ohjelmoitava-web/ohjelmoitava-web/))*
+:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 1** _(see course information at [Lovelace](http://lovelace.oulu.fi/ohjelmoitava-web/ohjelmoitava-web/))_
 
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Chapter summary</strong>
@@ -38,7 +38,9 @@ You can get a maximum of 5 points after completing this Chapter. More detailed e
 ---
 
 # RESTful API description
+
 ## Overview
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -48,9 +50,9 @@ You can get a maximum of 5 points after completing this Chapter. More detailed e
 
 Describe the API you are going to implement. Also describe the larger imaginary architecture that would exist around that API - while you do not need to implement these other components, they will be helpful in imagining context for your API. Your API will be a component that stores, and offers an interface to, some important data in the larger ecosystem. Think about a larger system, and then take out one key piece to examine - this will be your API.
 
-Describe the API briefly and comment what is the main functionality that it exposes. Focus in the API not in any specific application that is using this API. Take into account that in the end, a WEB API is an encapsulated functionality as well as the interface to access that functionality. Remember that your API is just one part of a larger machine. It does not need to do everything. There will be other components in the system to do those things. This course focuses on creating a small API in detail - thinking too big from the start will drown you in work later. 
+Describe the API briefly and comment what is the main functionality that it exposes. Focus in the API not in any specific application that is using this API. Take into account that in the end, a WEB API is an encapsulated functionality as well as the interface to access that functionality. Remember that your API is just one part of a larger machine. It does not need to do everything. There will be other components in the system to do those things. This course focuses on creating a small API in detail - thinking too big from the start will drown you in work later.
 
-A really short version of an overview for the RESTful Web API could be: 
+A really short version of an overview for the RESTful Web API could be:
 
 <em>“The discussion forum Web API offers different functionalities to structure non-real-time conversations among the people of a group about topics they are interested in certain topic. Messages are grouped in Threads, that at the same time are grouped in Topics. The messages are accessible to anyone, but posts can only be created by providing credentials of a registered user [...] This API could exist as part of an online learning environment system where it is responsible for offering discussion forum features that can be included in other components of the learning environment. For example, a programming task (managed by a different component) can include its own discussion board managed by the discussion forum API[...]“</em>
 
@@ -60,12 +62,12 @@ A really short version of an overview for the RESTful Web API could be:
 
 ---
 
-:pencil2: *Write your description here*
+:pencil2: _Write your description here_
 
 ---
 
-
 ## Main concepts and relations
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -74,14 +76,13 @@ A really short version of an overview for the RESTful Web API could be:
 <bloquote>
 <strong>Define</strong> the <strong>main concepts</strong> and describe the <strong>relations</strong> among them textually. Roughly, a concept is a real-world entity that is expected to be of interest to users or other services. This section will be a guideline for choosing your resources to implement in Deadline 3. Students should remember that some of the concepts might not be a resource by themselves, but just a part of it (resource property). In this section, students should not describe the RESTful resources, but identify which are the main ideas of the API. Do not forget to include the relations among the concepts.
 
-A description of the main concepts for the Forum API could be: 
+A description of the main concepts for the Forum API could be:
 
 <em>"The API permits users send messages. The forum contains a list of categories and a list of users. Each category specifies a name, a description and a thread. A thread is [...]The forum may contain 0 or more categories… Each category may have 0 or more threads… Users can write and read messages to a forum thread. A user has a profile, basic information, activity information (stores, for instance, all the messages sent by a user, the messages marked as favorites). [...]The user history contains information of the last 30 messages sent by the user.[…]"</em>
 
 Include a diagram which shows the relations among concepts.
 
-This section is important because it outlines the concepts that you will later implement. In particular, the diagram defined here will follow you throughout the project report and you will be adding more details to it. 
-
+This section is important because it outlines the concepts that you will later implement. In particular, the diagram defined here will follow you throughout the project report and you will be adding more details to it.
 
 </bloquote>
 
@@ -89,11 +90,45 @@ This section is important because it outlines the concepts that you will later i
 
 ---
 
-:pencil2: *Write your text here and draw the diagram*
+:pencil2: _Write your text here and draw the diagram_
 
----
+### Discription of main concepts:
+
+#### User:
+
+- the APIs permits user to register on the chat application.
+- contains basic information such as username, profile picture, and online status.
+- may have additional details like bio, preferences, and notification settings.
+- can send messages to the chat or group chat.
+- can make friends with other users.
+
+#### Group Chat:
+
+- involve multiple participants.
+- contains information about group members, roles, and permissions.
+
+#### Message:
+
+- contains the actual text content, sender, timestamp.
+
+#### Notification:
+
+- includes details like the type of notification, source (e.g., new message, friend request), and timestamp.
+
+#### Status:
+
+- indicates the online or offline status of a user.
+
+#### Friend/Contact:
+
+- Contains details about the relationship, such as friend requests, pending invitations, and blocked users.
+
+### Diagram that shows the relationship among concepts:
+
+## ![Alt text](./uploads/PWP_ERD.png)
 
 ## API uses
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -109,40 +144,54 @@ Describe at least one client and one service that could use your Web API. You mu
 
 ### Client: Web-Based Messaging Application
 
-#### Functionality: 
+#### Functionality:
+
 The web-based messaging application enables users to send and receive messages, participate in group chats, and manage their contacts using a web browser.
 
 How it uses the Web API:
 
-#### User Authentication: 
+#### User Authentication:
+
 The web app utilizes the Web API for user authentication, ensuring secure access to the messaging service. Users log in through the web app, and the authentication details are verified by the backend server through the Web API.
 
-#### Message Interaction: 
+#### Message Interaction:
+
 When a user sends a message, the web app communicates with the backend server via the Web API to submit the message data. Similarly, when a user wants to view their messages or check for new ones, the web app uses the Web API to request and receive the relevant message data from the server.
-#### Real-time Updates: 
+
+#### Real-time Updates:
+
 Through the Web API, the web app establishes and maintains a WebSocket connection with the backend server to receive real-time updates on new messages, ensuring an interactive and responsive user experience.
-#### Contact Management: 
+
+#### Contact Management:
+
 The web app uses the Web API to manage user contacts, such as adding or removing contacts, retrieving contact lists, and updating contact information.
 
 ### Service: Backend Chat Server
 
-#### Functionality: 
+#### Functionality:
+
 The backend chat server is responsible for managing user accounts, storing and retrieving messages, handling real-time communication, and providing a reliable infrastructure for the web-based chat application.
 
 How it uses the Web API:
-#### User Authentication: 
+
+#### User Authentication:
+
 The server exposes Web API endpoints for user authentication, enabling the web app to securely authenticate users during the login process.
 
-#### Message Processing: 
+#### Message Processing:
+
 When the web app sends a message, the server processes the message data received through the Web API, stores it in the database, and serves it to the recipient when requested. Message retrieval and submission are done through Web API endpoints.
-#### Real-time Communication: 
+
+#### Real-time Communication:
+
 The server uses WebSockets or a similar technology through the Web API to establish and maintain connections with web clients, allowing for real-time communication and immediate delivery of new messages.
-#### Contact Management: 
+
+#### Contact Management:
+
 The server provides Web API endpoints for managing user contacts, allowing the web app to perform operations such as adding, removing, or updating contact information.
 
-
-
 ## Related work
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -158,18 +207,16 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 ---
 
-
-
-:pencil2: *Write your text here*
+:pencil2: _Write your text here_
 
 ---
 
-
 ## Resources allocation
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+
+| **Task** | **Student** | **Estimated time** |
+| :------: | :---------: | :----------------: |
+|          |             |                    |
+|          |             |                    |
+|          |             |                    |
+|          |             |                    |
+|          |             |                    |
