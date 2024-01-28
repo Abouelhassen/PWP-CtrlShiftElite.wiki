@@ -92,7 +92,9 @@ The database for this API encompasses key tables:
 
 
 ## Database Selection
+
 For this chat application, a real-time, scalable database is crucial. We will use MongoDB as it is well-suited for this purpose. Its flexibility in handling diverse data formats, scalability, and performance in managing real-time data make it ideal. MongoDB's schema-less nature allows for easy modification of data structures, essential for the dynamic requirements of chat applications. Additionally, it supports large volumes of data and complex queries, which are typical in chat applications with extensive user interactions and message histories.
+
 Integrating MongoDB with Node.js and React further enhances the system's efficiency, ensuring seamless data flow and user experience. This combination provides a robust foundation for a high-performance chat application capable of supporting a wide range of features and a growing user base.
 ---
 
