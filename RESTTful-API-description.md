@@ -64,7 +64,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 :pencil2: _Write your description here_
 
-**# Introduction to the API**
+## Introduction to the API
 The chat application Web API is a sophisticated platform designed to facilitate real-time and asynchronous messaging. This API is essential for implementing features like one-to-one chats, group chats, and real-time notifications. It serves as a vital component within a broader digital communication ecosystem.
 
 # Core Functionalities
