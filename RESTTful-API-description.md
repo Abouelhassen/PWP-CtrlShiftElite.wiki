@@ -101,11 +101,13 @@ This section is important because it outlines the concepts that you will later i
 - may have additional details like bio, preferences, and notification settings.
 - can send messages to the chat or group chat.
 - can make friends with other users.
+- have status that indicates the online or offline status.
 
 #### Group Chat:
 
 - involve multiple participants.
-- contains information about group members, roles, and permissions.
+- contains information about group members
+- roles (3 roles: member that can seen and send messages to group, moderator that can add new members to group or remove members, group owner that can set role for members and add or remove members).
 
 #### Message:
 
@@ -114,10 +116,6 @@ This section is important because it outlines the concepts that you will later i
 #### Notification:
 
 - includes details like the type of notification, source (e.g., new message, friend request), and timestamp.
-
-#### Status:
-
-- indicates the online or offline status of a user.
 
 #### Friend/Contact:
 
