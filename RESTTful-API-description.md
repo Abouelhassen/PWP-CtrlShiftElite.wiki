@@ -250,7 +250,22 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 ---
 
-:pencil2: _Write your text here_
+:pencil2: One great example of an API that resembles the functionality provided by our proposed API is SendBird API. SendBird is a powerful messaging platform that provides APIs for implementing chat, messaging, and real-time features. It supports one-on-one and group messaging, as well as various chat-related functionalities like file sharing, push notifications and more. With regards to real-time messaging, SendBird enables real-time one-to-one and group messaging, allowing users to send and receive messages instantly. This is essential for building chat applications, in-app messaging, and other real-time communication features and this is very much similar to what we're trying to achieve in our API. SendBird also provides user authentication and management, allowing the capability to securely identify and manage users within an application ensuring that only authorized users can access the messaging features. In addition, the API supports the exchange of rich media content, including images, videos, and files which is crucial for enhancing user engagement and providing a more dynamic messaging experience.
+
+The SendBird API is classified as a messaging API, and more specifically, it falls under the category of Real-Time Communication and Chat APIs. When it comes to the architectural style or type, it aligns with a combination of RESTful principles and WebSocket-based communication:
+1. RESTful Principles: SendBird API has RESTful aspects, especially in terms of resource-based URLs, HTTP methods (GET, POST, PUT, DELETE), and the use of standard HTTP status codes. For example, you can create, retrieve, update, and delete resources such as users, channels, and messages using HTTP methods.
+
+2. WebSocket Communication: While RESTful principles are evident, the real-time aspects of SendBird, such as instant messaging and notifications, are often facilitated through WebSocket communication alongside the RESTful aspects. WebSocket is a communication protocol that provides full-duplex communication channels over a single TCP connection, allowing for real-time bidirectional communication. 
+
+SendBird successfully incorporates RESTful principles for certain operations, especially those related to CRUD (Create, Read, Update, Delete) operations on resources like users and channels. However, it leverages WebSocket communication to achieve real-time features, making it a hybrid API that combines RESTful and WebSocket-based approaches. This combination provides developers  both the benefits of RESTful interactions and the efficiency of real-time communication in their applications.
+
+Examples of a client that uses SendBird API would be:
+1. Online Marketplaces: Companies building platforms for buying and selling goods or services often use SendBird to facilitate communication between buyers and sellers.
+2. Gaming Platforms: Online gaming platforms use SendBird to implement in-game chat, group chats, and real-time communication between players.
+3. Healthcare Apps: Healthcare applications utilize SendBird for secure messaging and real-time communication between patients, healthcare providers, and support staff.
+
+
+
 
 ---
 
