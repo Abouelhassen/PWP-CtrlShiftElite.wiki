@@ -284,34 +284,34 @@ Examples of a client that uses SendBird API would be:
 
 ## Resources allocation
 
-|                       **Task**                       |         **Student**         | **Estimated time** |
-| :--------------------------------------------------: | :-------------------------: | :----------------: |
-|           **Deliverable 1 - Project Plan**           |
-|                - Task 1: API overview                |        Toseef Ahmed         |      2 hours       |
-|    - Task 2: Main Concepts and Relations Diagram     |         Hung Trinh          |      3 hours       |
-|                  - Task 3: API uses                  |         Saim Akhtar         |      4 hours       |
-|                - Task 4: Related work                |        Mazen Hassaan        |      3 hours       |
-|          - Task 5: Review and Coordination           |        All Students         |      5 hours       |
-|             **Deliverable 2 - Database**             |
-|     - Task 6: Database Design and Main Entities      | Hung Trinh & Mazen Hassaan  |      5 hours       |
-| - Task 7: API Implementation - Database Integration  |  Saim Akhtar & Saim Akhtar  |      5 hours       |
-|          - Task 8: Review and Coordination           |        All Students         |      5 hours       |
-|        **Deliverable 3 - API Implementation**        |
-|    - Task 9: API Implementation - User Management    |        Toseef Ahmed         |      8 hours       |
-|   - Task 10: API Implementation - Message Handling   |         Hung Trinh          |      7 hours       |
-|      - Task 11: API Implementation - Group Chat      |        Mazen Hassaan        |      5 hours       |
-|  - Task 12: API Implementation - Real-time Updates   |         Saim Akhtar         |      5 hours       |
-|  - Task 13: API Implementation - Contact Management  |  Toseef Ahmed & Hung Trinh  |      5 hours       |
-|          - Task 14: Review and Coordination          |        All Students         |      10 hours      |
+| **Task**                                             | **Student**                 | **Estimated time** |
+| :--------------------------------------------------- | --------------------------- | :----------------: |
+| **Deliverable 1 - Project Plan**                     |
+| - Task 1: API overview                               | Toseef Ahmed                |      2 hours       |
+| - Task 2: Main Concepts and Relations Diagram        | Hung Trinh                  |      3 hours       |
+| - Task 3: API uses                                   | Saim Akhtar                 |      4 hours       |
+| - Task 4: Related work                               | Mazen Hassaan               |      3 hours       |
+| - Task 5: Review and Coordination                    | All Students                |      5 hours       |
+| **Deliverable 2 - Database**                         |
+| - Task 6: Database Design and Main Entities          | Hung Trinh & Mazen Hassaan  |      5 hours       |
+| - Task 7: API Implementation - Database Integration  | Saim Akhtar & Saim Akhtar   |      5 hours       |
+| - Task 8: Review and Coordination                    | All Students                |      5 hours       |
+| **Deliverable 3 - API Implementation**               |
+| - Task 9: API Implementation - User Management       | Toseef Ahmed                |      8 hours       |
+| - Task 10: API Implementation - Message Handling     | Hung Trinh                  |      7 hours       |
+| - Task 11: API Implementation - Group Chat           | Mazen Hassaan               |      5 hours       |
+| - Task 12: API Implementation - Real-time Updates    | Saim Akhtar                 |      5 hours       |
+| - Task 13: API Implementation - Contact Management   | Toseef Ahmed & Hung Trinh   |      5 hours       |
+| - Task 14: Review and Coordination                   | All Students                |      10 hours      |
 | **Deliverable 4 - API Documentation and Hypermedia** |
-|        - Task 15: Documentation - User Guide         |        Mazen Hassaan        |      7 hours       |
-|       - Task 16: Documentation - API Reference       |         Saim Akhtar         |      6 hours       |
-|          - Task 17: Hypermedia Integration           |  Toseef Ahmed & Hung Trinh  |      2 hours       |
-|          - Task 18: Review and Coordination          |        All Students         |      5 hours       |
-|             **Deliverable 5 - API Use**              |
-|        - Task 19: API Integration in Web App         |        Toseef Ahmed         |      12 hours      |
-|     - Task 20: API Integration in Backend Server     |         Hung Trinh          |      12 hours      |
-|           - Task 21: Testing and Debugging           | Mazen Hassaan & Saim Akhtar |      6 hours       |
-|          - Task 22: Review and Coordination          |        All Students         |      5 hours       |
-|   **Final Deliverable - Reflection and Feedback**    |
-|          - Task 23: Reflection and Feedback          |        All Students         |      15 hours      |
+| - Task 15: Documentation - User Guide                | Mazen Hassaan               |      7 hours       |
+| - Task 16: Documentation - API Reference             | Saim Akhtar                 |      6 hours       |
+| - Task 17: Hypermedia Integration                    | Toseef Ahmed & Hung Trinh   |      2 hours       |
+| - Task 18: Review and Coordination                   | All Students                |      5 hours       |
+| **Deliverable 5 - API Use**                          |
+| - Task 19: API Integration in Web App                | Toseef Ahmed                |      12 hours      |
+| - Task 20: API Integration in Backend Server         | Hung Trinh                  |      12 hours      |
+| - Task 21: Testing and Debugging                     | Mazen Hassaan & Saim Akhtar |      6 hours       |
+| - Task 22: Review and Coordination                   | All Students                |      5 hours       |
+| **Final Deliverable - Reflection and Feedback**      |
+| - Task 23: Reflection and Feedback                   | All Students                |      15 hours      |
