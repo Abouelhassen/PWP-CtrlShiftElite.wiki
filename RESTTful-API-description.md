@@ -294,7 +294,7 @@ Examples of a client that uses SendBird API would be:
 | - Task 5: Review and Coordination                    | All Students                |      2 hours       |    1 hour     |
 | **Deliverable 2 - Database**                         |
 | - Task 6: Database Design and Main Entities          | Hung Trinh & Mazen Hassaan  |      5 hours       |               |
-| - Task 7: API Implementation - Database Integration  | Saim Akhtar & Saim Akhtar   |      5 hours       |               |
+| - Task 7: API Implementation - Database Integration  | Saim Akhtar & Toseef Ahmed  |      5 hours       |               |
 | - Task 8: Review and Coordination                    | All Students                |      5 hours       |               |
 | **Deliverable 3 - API Implementation**               |
 | - Task 9: API Implementation - User Management       | Toseef Ahmed                |      8 hours       |               |
