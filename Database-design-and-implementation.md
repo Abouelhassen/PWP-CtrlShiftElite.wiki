@@ -180,10 +180,8 @@ Here is the figure illustating Entity Relationship Diagram (ERD), which is gener
 
 ## Resources allocation
 
-|                      **Task**                       |        **Student**         | **Estimated time** |
-| :-------------------------------------------------: | :------------------------: | :----------------: |
-|     - Task 1: Database Design and Main Entities     | Hung Trinh & Mazen Hassaan |      5 hours       |
-| - Task 2: API Implementation - Database Integration | Saim Akhtar & Toseef Ahmed |      5 hours       |
-|          - Task 3: Review and Coordination          |        All Students        |      3 hours       |
-|                                                     |                            |                    |
-|                                                     |                            |                    |
+| **Task**                                    |        **Student**         | **Estimated time** |
+| :------------------------------------------ | :------------------------: | :----------------: |
+| - Task 1: Database Design and Main Entities | Hung Trinh & Mazen Hassaan |      5 hours       |
+| - Task 2: Database Implementation           | Saim Akhtar & Toseef Ahmed |      5 hours       |
+| - Task 3: Review and Coordination           |        All Students        |      3 hours       |
