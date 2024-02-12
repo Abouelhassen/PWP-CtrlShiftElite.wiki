@@ -107,7 +107,7 @@ Entity **chats**
   | type | string | direct, group (enum) | Type of chat (direct or group) | Required | |
   | members | array of ObjectId (ref: 'user') | required if type is direct | Array of user objects representing chat members | Required if type is direct | Foreign key referencing 'user' collection |
   | messages | array of ObjectId (ref: 'message') | default: [] | Array of message objects in the chat | | Foreign key referencing 'message' collection |
-  | group | ObjectId | required if type is group | Reference to the associated group | Required if type is group | Foreign key referencing 'Group' collection |
+  | group | ObjectId | required if type is group | Reference to the associated group | Required if type is group | Foreign key referencing 'group' collection |
 
 Entity **groups**
 
