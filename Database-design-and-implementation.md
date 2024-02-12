@@ -81,14 +81,65 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: _The table can have the following structure_
 
-|       **Name**        |    **Type**    |       **Restrictions**        |       **Description**        |  **Characteristics**  |       **Links**       |
-| :-------------------: | :------------: | :---------------------------: | :--------------------------: | :-------------------: | :-------------------: |
-| Name of the attribute | Attribute type | Values that the type can take | Description of the attribute | Uniquenes, default... | keys and foreign keys |
-|                       |                |                               |                              |                       |                       |
-|                       |                |                               |                              |                       |                       |
-|                       |                |                               |                              |                       |                       |
+Entity **users**
+
+- Description: Represents a user in the system.
+- Attributes:
+  | **Name** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Links** |
+  | :-------------------: | :------------: | :---------------------------: | :--------------------------: | :-------------------: | :-------------------: |
+  | \_id | ObjectId | | MongoDB-generated unique identifier for the user | Unique | Primary key |
+  | username | string | unique, required | User's username | Unique | |
+  | password | string | required | User's password | | |
+  | email | string | unique, required | User's email | Unique | |
+  | firstName | string | | User's first name | | |
+  | lastName | string | | User's last name | | |
+  | avatar | string | | URL or path to user's avatar | | |
+  | status | string | online, offline, typing (enum) | User's current status | Required, default: 'offline' | |
+  | friends | array of ObjectId (ref: 'User') | | Array of User objects representing the user's friends | | Foreign key referencing 'User' collection |
+
+Entity **chats**
+
+- Description: Represents a chat in the system, which can be either direct or group.
+- Attributes:
+  | **Name** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Links** |
+  | :---------: | :------------: | :----------------------------: | :--------------------------: | :-------------------: | :-------------------: |
+  | \_id | ObjectId | | MongoDB-generated unique identifier for the chat | Unique | Primary key |
+  | type | string | direct, group (enum) | Type of chat (direct or group) | Required | |
+  | members | array of ObjectId (ref: 'User') | required if type is direct | Array of User objects representing chat members | Required if type is direct | Foreign key referencing 'User' collection |
+  | messages | array of ObjectId (ref: 'Message') | default: [] | Array of Message objects in the chat | | Foreign key referencing 'Message' collection |
+  | group | ObjectId | required if type is group | Reference to the associated group | Required if type is group | Foreign key referencing 'Group' collection |
+
+Entity **groups**
+
+- Description: Represents a group in the system.
+- Attributes:
+  | **Name** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Links** |
+  | :----------------: | :------------: | :----------------------------: | :--------------------------: | :-------------------: | :-------------------: |
+  | \_id | ObjectId | | MongoDB-generated unique identifier for the group | Unique | Primary key |
+  | groupName | string | required | Name of the group | Required | |
+  | members | array of ObjectId (ref: 'User') | | Array of User objects representing group members | | Foreign key referencing 'User' collection |
+  | createdBy | ObjectId | | Reference to the user who created the group | | Foreign key referencing 'User' collection |
+  | createdAt | Date | default: Date.now | Date and time when the group was created | Default value: current date and time | |
+  | groupDescription | string | | Description or additional information about the group | | |
+
+Entity **message**
+
+- Description: Represents a message in the system.
+- Attributes:
+  | **Name** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Links** |
+  | :---------: | :------------: | :----------------------------: | :--------------------------: | :-------------------: | :-------------------: |
+  | \_id | ObjectId | | MongoDB-generated unique identifier for the message | Unique | Primary key |
+  | sender | ObjectId | required | Reference to the user who sent the message | Required | Foreign key referencing 'User' collection |
+  | content | string | required | Text content of the message | Required | |
+  | sentAt | Date | default: Date.now | Date and time when the message was sent | Default value: current date and time | |
+  | type | string | read, unread (enum) | Type of message (read or unread) | Required, default: 'unread' | |
+  | seenBy | array of ObjectId (ref: 'User') | required | Array of User objects representing users who have seen the message | Required | Foreign key referencing 'User' collection |
 
 :pencil2: _Do not forget to include a diagram presenting the relations_
+
+Here is the figure illustating Entity Relationship Diagram (ERD), which is generated using Moon Modeler - a database design tool for noSQL databases like MongoDB that helps draw ERD and generate scripts for the model:
+
+![figure](uploads/ERD.png)
 
 ---
 
