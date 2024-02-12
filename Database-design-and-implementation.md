@@ -88,14 +88,14 @@ Entity **users**
   | **Name** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Links** |
   | :-------------------: | :------------: | :---------------------------: | :--------------------------: | :-------------------: | :-------------------: |
   | \_id | ObjectId | | MongoDB-generated unique identifier for the user | Unique | Primary key |
-  | username | string | unique, required | User's username | Unique | |
-  | password | string | required | User's password | | |
-  | email | string | unique, required | User's email | Unique | |
-  | firstName | string | | User's first name | | |
-  | lastName | string | | User's last name | | |
+  | username | string | unique, required | user's username | Unique | |
+  | password | string | required | user's password | | |
+  | email | string | unique, required | user's email | Unique | |
+  | firstName | string | | user's first name | | |
+  | lastName | string | | user's last name | | |
   | avatar | string | | URL or path to user's avatar | | |
-  | status | string | online, offline, typing (enum) | User's current status | Required, default: 'offline' | |
-  | friends | array of ObjectId (ref: 'User') | | Array of User objects representing the user's friends | | Foreign key referencing 'User' collection |
+  | status | string | online, offline, typing (enum) | user's current status | Required, default: 'offline' | |
+  | friends | array of ObjectId (ref: 'user') | | Array of user objects representing the user's friends | | Foreign key referencing 'user' collection |
 
 Entity **chats**
 
@@ -105,8 +105,8 @@ Entity **chats**
   | :---------: | :------------: | :----------------------------: | :--------------------------: | :-------------------: | :-------------------: |
   | \_id | ObjectId | | MongoDB-generated unique identifier for the chat | Unique | Primary key |
   | type | string | direct, group (enum) | Type of chat (direct or group) | Required | |
-  | members | array of ObjectId (ref: 'User') | required if type is direct | Array of User objects representing chat members | Required if type is direct | Foreign key referencing 'User' collection |
-  | messages | array of ObjectId (ref: 'Message') | default: [] | Array of Message objects in the chat | | Foreign key referencing 'Message' collection |
+  | members | array of ObjectId (ref: 'user') | required if type is direct | Array of user objects representing chat members | Required if type is direct | Foreign key referencing 'user' collection |
+  | messages | array of ObjectId (ref: 'message') | default: [] | Array of message objects in the chat | | Foreign key referencing 'message' collection |
   | group | ObjectId | required if type is group | Reference to the associated group | Required if type is group | Foreign key referencing 'Group' collection |
 
 Entity **groups**
@@ -117,8 +117,8 @@ Entity **groups**
   | :----------------: | :------------: | :----------------------------: | :--------------------------: | :-------------------: | :-------------------: |
   | \_id | ObjectId | | MongoDB-generated unique identifier for the group | Unique | Primary key |
   | groupName | string | required | Name of the group | Required | |
-  | members | array of ObjectId (ref: 'User') | | Array of User objects representing group members | | Foreign key referencing 'User' collection |
-  | createdBy | ObjectId | | Reference to the user who created the group | | Foreign key referencing 'User' collection |
+  | members | array of ObjectId (ref: 'user') | | Array of user objects representing group members | | Foreign key referencing 'user' collection |
+  | createdBy | ObjectId | | Reference to the user who created the group | | Foreign key referencing 'user' collection |
   | createdAt | Date | default: Date.now | Date and time when the group was created | Default value: current date and time | |
   | groupDescription | string | | Description or additional information about the group | | |
 
@@ -129,11 +129,11 @@ Entity **message**
   | **Name** | **Type** | **Restrictions** | **Description** | **Characteristics** | **Links** |
   | :---------: | :------------: | :----------------------------: | :--------------------------: | :-------------------: | :-------------------: |
   | \_id | ObjectId | | MongoDB-generated unique identifier for the message | Unique | Primary key |
-  | sender | ObjectId | required | Reference to the user who sent the message | Required | Foreign key referencing 'User' collection |
+  | sender | ObjectId | required | Reference to the user who sent the message | Required | Foreign key referencing 'user' collection |
   | content | string | required | Text content of the message | Required | |
   | sentAt | Date | default: Date.now | Date and time when the message was sent | Default value: current date and time | |
   | type | string | read, unread (enum) | Type of message (read or unread) | Required, default: 'unread' | |
-  | seenBy | array of ObjectId (ref: 'User') | required | Array of User objects representing users who have seen the message | Required | Foreign key referencing 'User' collection |
+  | seenBy | array of ObjectId (ref: 'user') | required | Array of user objects representing users who have seen the message | Required | Foreign key referencing 'user' collection |
 
 :pencil2: _Do not forget to include a diagram presenting the relations_
 
