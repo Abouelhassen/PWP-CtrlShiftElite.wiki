@@ -79,9 +79,9 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 ---
 
-:pencil2: _The table can have the following structure_
+Our database has totally 4 entities:
 
-Entity **users**
+1. Entity **users**
 
 - Description: Represents a user in the system.
 - Attributes:
@@ -97,7 +97,7 @@ Entity **users**
   | status | string | online, offline, typing (enum) | user's current status | Required, default: 'offline' | |
   | friends | array of ObjectId (ref: 'user') | | Array of user objects representing the user's friends | | Foreign key referencing 'user' collection |
 
-Entity **chats**
+2. Entity **chats**
 
 - Description: Represents a chat in the system, which can be either direct or group.
 - Attributes:
@@ -109,7 +109,7 @@ Entity **chats**
   | messages | array of ObjectId (ref: 'message') | default: [] | Array of message objects in the chat | | Foreign key referencing 'message' collection |
   | group | ObjectId | required if type is group | Reference to the associated group | Required if type is group | Foreign key referencing 'group' collection |
 
-Entity **groups**
+3. Entity **groups**
 
 - Description: Represents a group in the system.
 - Attributes:
@@ -122,7 +122,7 @@ Entity **groups**
   | createdAt | Date | default: Date.now | Date and time when the group was created | Default value: current date and time | |
   | groupDescription | string | | Description or additional information about the group | | |
 
-Entity **message**
+4. Entity **message**
 
 - Description: Represents a message in the system.
 - Attributes:
