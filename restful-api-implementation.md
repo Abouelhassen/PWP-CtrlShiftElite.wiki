@@ -55,10 +55,20 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 :pencil2: _List your resources here. You can use the table below for listing resources. You can also list unimplemented resources if you think they are worth mentioning_
 
-|  Resource name  | Resource url | Resource description | Supported Methods | Implemented |
-| :-------------: | :----------: | :------------------: | :---------------: | :---------: |
-| Resource Name 1 |              |                      |                   |             |
-| Resource Name 2 |              |                      |                   |             |
+| Resource name  | Resource url  |           Resource description            |   Supported Methods    | Implemented |
+| :------------: | :-----------: | :---------------------------------------: | :--------------------: | :---------: |
+| Authentication |     /auth     |       User authentication endpoints       |          POST          |     Yes     |
+|     Login      |  /auth/login  |            User login endpoint            |          POST          |     Yes     |
+|     Signup     | /auth/signup  |           User signup endpoint            |          POST          |     Yes     |
+|     Users      |    /users     |              User management              | GET, POST, PUT, DELETE |     Yes     |
+|  Single User   |   /user/:id   |  Get, update, or delete a specific user   |    GET, PUT, DELETE    |     Yes     |
+| User by UserID | /user/:userID |       Get a user by their unique ID       |          GET           |     Yes     |
+|   Chat Rooms   |    /chats     |           Chat room management            |   GET, POST, DELETE    |     Yes     |
+|  Single Chat   |  /chats/:id   |  Get, update, or delete a specific chat   |    GET, PUT, DELETE    |     Yes     |
+|     Groups     |    /group     |             Group management              | GET, POST, PUT, DELETE |     Yes     |
+|  Single Group  |  /group/:id   |  Get, update, or delete a specific group  |    GET, PUT, DELETE    |     Yes     |
+|    Messages    |   /messages   |            Message management             |   GET, POST, DELETE    |     Yes     |
+| Single Message | /messages/:id | Get, update, or delete a specific message |    GET, PUT, DELETE    |     Yes     |
 
 ---
 
@@ -157,6 +167,37 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 ---
 
 :pencil2: _Write your text here_
+
+Our API meets the REST principles of Addressability, Uniform interface, and Statelessness:
+
+### Addressability:
+
+Our API ensures addressability by assigning unique URIs (Uniform Resource Identifiers) to each resource. For instance:
+
+- `/users` is where you find user resources
+- `/chats` is dedicated to chat room resources
+- `/groups` is where group resources reside
+
+These distinct URIs allow clients to access and manipulate resources individually, maintaining clarity and organization.
+
+### Uniform interface:
+
+We've stuck to the uniform interface principle by offering a consistent method for clients to interact with resources. Here's how:
+
+- **HTTP Methods**: We rely on standard HTTP methods (GET, POST, PUT, DELETE) to carry out CRUD (Create, Read, Update, Delete) operations on resources. For example:
+  - `GET /users` retrieves user lists
+  - `POST /users` adds new users
+  - `PUT /users/:id` updates a specific existing user data
+  - `DELETE /users/:id` removes a specific user
+- **Resource-based URIs**: Our URIs reflect resource hierarchy, like `/users/:id` denoting a specific user by their unique ID.
+- **HTTP Status Codes**: We utilize common HTTP status codes to signal request outcomes, such as 200 for success, 404 for resource not found, and 500 for server errors.
+
+### Statelessness:
+
+Our API operates without maintaining client state between requests. Each request contains all necessary information for the server to process it, ensuring no reliance on server-side sessions. This is accomplished by:
+
+- **No server-side sessions**: Our API doesn't depend on server-side sessions to preserve client state. Instead, every request carries essential information like authentication tokens or resource identifiers.
+- **Client-managed state**: Clients are tasked with managing their state, such as authentication tokens, which they include in each request.
 
 ---
 
