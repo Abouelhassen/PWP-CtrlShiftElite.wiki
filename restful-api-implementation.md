@@ -228,6 +228,8 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 :pencil2: _Write your text here_
 
+We haven't utilized URL converters in our API implementation.
+
 ---
 
 ### Schema Validation
@@ -244,6 +246,12 @@ Write a short description of your JSON schemas, including key decision making fo
 ---
 
 :pencil2: _Write your text here_
+
+In our application, we have utilized DTOs (Data Transfer Objects) with class-validator for input validation rather than JSON schema validation. The decision to use class-validator was based on its simplicity, robustness, and seamless integration with the NestJS framework.
+
+Our DTOs, such as the "UpdateUserDto" and "CreateUserDto," define the structure of incoming data payloads and specify validation rules for each field. For example, in the "UpdateUserDto," we validate fields like email, password, firstName, lastName, username, profilePicture, and status using class-validator decorators such as "@IsEmail," "@IsString," "@IsUrl," and "@IsEnum."
+
+Through the use of DTOs and class-validator, we maintain data integrity and consistency by enforcing validation rules on incoming data payloads. Each DTO is tailored to the specific requirements of its corresponding endpoint, ensuring that only valid data is accepted by our API.
 
 ---
 
@@ -262,6 +270,8 @@ Explain your caching decisions here. Include an explanation for every GET method
 
 :pencil2: _Write your text here_
 
+Currently, our API does not implement server-side caching.
+
 ---
 
 ### Authentication
@@ -278,14 +288,39 @@ Explain your authentication scheme here. Describe the authentication requirement
 ---
 
 :pencil2: _Write your text here_
+Our authentication scheme revolves around JSON Web Tokens (JWT), providing a stateless and secure method for authenticating users in our API.In details:
+
+1. **JWT Implementation**:
+
+   - When a user successfully logs in or signs up, our API issues a JWT containing the user's information and a timestamp.
+   - This JWT is signed using a secret key, ensuring its integrity and authenticity.
+   - The client includes this JWT in the `Authorization` header of subsequent requests to access protected resources.
+   - Upon receiving a request, the API uses the `JwtStrategy` in auth middleware to validate the JWT and extract user information from the token payload.
+
+2. **Authentication Requirements for Resources**:
+
+   - Each resource in our API has different authentication requirements based on its sensitivity and access control policies:
+     - **User Resource**: Authentication is required for all operations (e.g., getting user details, updating user information).
+     - **Chat Resource**: Authentication is required to view or interact with chats.
+     - **Group Resource**: Authentication is required for group-related operations.
+     - **Message Resource**: Authentication is required for sending or retrieving messages.
+
+3. **Reasoning for Decisions**:
+
+   - We chose JWT-based authentication due to its stateless nature, scalability, and flexibility.
+   - JWTs allow us to securely transmit user information between the client and server without the need for session storage or database lookups.
+   - The expiration time of JWT tokens (set to 2 hours in our configuration) balances security and usability, ensuring that tokens expire relatively quickly to mitigate the risk of token leakage or misuse.
+
+4. **API Key Distribution Plan**:
+   - While our current implementation focuses on JWT-based authentication, we plan to incorporate API keys for additional security and access control measures.
+   - API keys will be generated for registered clients or users and securely distributed via secure channels.
+   - Clients will include these API keys in their requests as an additional layer of authentication and authorization.
 
 ---
 
 ## Resources allocation
 
-| **Task** | **Student** | **Estimated time** |
-| :------: | :---------: | :----------------: |
-|          |             |                    |
-|          |             |                    |
-|          |             |                    |
-|          |             |                    |
+|                    **Task**                    | **Student** | **Estimated time** |
+| :--------------------------------------------: | :---------: | :----------------: |
+| api and testing for auth, user, chat, messages |   Toseef    |      15 hours      |
+|        api for group and documentation         |    Hung     |      10 hours      |
