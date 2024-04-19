@@ -63,7 +63,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |     Users      |    /users     |              User management              | GET, POST, PUT, DELETE |     Yes     |
 |  Single User   |   /user/:id   |  Get, update, or delete a specific user   |    GET, PUT, DELETE    |     Yes     |
 | User by UserID | /user/:userID |       Get a user by their unique ID       |          GET           |     Yes     |
-|   Chat Rooms   |    /chats     |           Chat room management            |   GET, POST, DELETE    |     Yes     |
+|     Chats      |    /chats     |           Chat room management            |   GET, POST, DELETE    |     Yes     |
 |  Single Chat   |  /chats/:id   |  Get, update, or delete a specific chat   |    GET, PUT, DELETE    |     Yes     |
 |     Groups     |    /group     |             Group management              | GET, POST, PUT, DELETE |     Yes     |
 |  Single Group  |  /group/:id   |  Get, update, or delete a specific group  |    GET, PUT, DELETE    |     Yes     |
