@@ -194,9 +194,7 @@ For all resources you must cover:
 
 ## Resources allocation
 
-| **Task** | **Student** | **Estimated time** |
-| :------: | :---------: | :----------------: |
-|          |             |                    |
-|          |             |                    |
-|          |             |                    |
-|          |             |                    |
+|              **Task**              |      **Student**      | **Estimated time** |
+| :--------------------------------: | :-------------------: | :----------------: |
+| Draw state diagram and documenting |         Hung          |      4 hours       |
+|       Swagger documentation        | Toseef + Hung +Ahktar |      10 hours      |
