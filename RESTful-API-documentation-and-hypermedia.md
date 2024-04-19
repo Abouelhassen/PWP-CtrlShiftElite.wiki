@@ -1,9 +1,9 @@
 # Important information for Deadline 4
 
-
-:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 4** *(see course information at [Lovelace](http://lovelace.oulu.fi))*
+:bangbang:&nbsp;&nbsp;**This chapter should be completed by Deadline 4** _(see course information at [Lovelace](http://lovelace.oulu.fi))_
 
 ---
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Chapter summary</strong>
@@ -30,6 +30,7 @@ In this chapter, the students&nbsp;<strong>must modify their API to use hypermed
 </details>
 
 ---
+
 <details>
 <summary>
 :heavy_check_mark:&nbsp;&nbsp;&nbsp;&nbsp; <strong>Chapter evaluation (max 18 points)</strong>
@@ -44,7 +45,9 @@ You can get a maximum of 18 points after completing this section. More detailed 
 ---
 
 # Hypermedia
+
 ## Resource relations
+
 <details>
 <summary>
 :bookmark_tabs:&nbsp;&nbsp;<strong>Content that must be included in the section</strong>
@@ -61,10 +64,12 @@ Include a state diagram of your application, with all the application states. Ea
 
 ---
 
-:pencil2: *Draw here your state machine diagram*
+:pencil2: _Draw here your state machine diagram_
+<img src="uploads/State-machine-diagram.png"></img>
 
 ---
-## Hypermedia implementation 
+
+## Hypermedia implementation
 
 <details>
 <summary>
@@ -82,11 +87,13 @@ Include a state diagram of your application, with all the application states. Ea
 </details>
 
 ---
-:pencil2: *You do not need to write anything in this section, just complete the implementation.*
+
+:pencil2: _You do not need to write anything in this section, just complete the implementation._
 
 ---
 
 ### RESTful API testing using hypermedia
+
 <details>
 <summary>
 :computer:&nbsp;&nbsp;&nbsp;&nbsp; <strong>TODO: SOFTWARE TO DELIVER IN THIS SECTION</strong>
@@ -121,9 +128,11 @@ In this section it is your responsibility that your API handles requests correct
 </details>
 
 ---
-:pencil2: *Most important part of this section is completing the implementation. Write down here a short reflection on  the main errors you have solved thanks to the functional tests.*
+
+:pencil2: _Most important part of this section is completing the implementation. Write down here a short reflection on the main errors you have solved thanks to the functional tests._
 
 ---
+
 ## Justification on Hypermedia Implementation
 
 <details>
@@ -140,7 +149,6 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 :pencil2: <em>Write your text here </em>
 
-
 ---
 
 # RESTful API documentation
@@ -153,9 +161,10 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 </summary>
 
 <bloquote>
-<p>Use any of the tools presented in Exercise 3 to document the API. 
+<p>Use any of the tools presented in Exercise 3 to document the API.
 
 For all resources you must cover:
+
 <ul>
 <li>The possible HTTP methods exposed by this resource</li>
 <li>The headers in the request and responses</li>
@@ -176,16 +185,15 @@ For all resources you must cover:
 
 ---
 
-
 :pencil2: <em>Put the link to your API documentation here</em>
-
 
 ---
 
 ## Resources allocation
-|**Task** | **Student**|**Estimated time**|
-|:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+
+| **Task** | **Student** | **Estimated time** |
+| :------: | :---------: | :----------------: |
+|          |             |                    |
+|          |             |                    |
+|          |             |                    |
+|          |             |                    |
