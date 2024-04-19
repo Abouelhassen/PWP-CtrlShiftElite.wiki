@@ -65,7 +65,10 @@ Include a state diagram of your application, with all the application states. Ea
 ---
 
 :pencil2: _Draw here your state machine diagram_
+
 <img src="uploads/State-machine-diagram.png"></img>
+
+This state diagram outlines the flow of a chat application, user can login/register to authenticate. Users can access chats, groups, and from there can access messages.
 
 ---
 
