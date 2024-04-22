@@ -149,6 +149,8 @@ In this section it is your responsibility that your API handles requests correct
 
 :pencil2: _Most important part of this section is completing the implementation. Write down here a short reflection on which are the main errors you have solved thanks to the functional tests._
 
+Thanks to the functional tests implemented for the RESTful API, several critical errors were identified and resolved. These included issues such as incorrect status codes being returned for certain requests, validation failures due to invalid inputs, and improper handling of exceptions. By systematically testing each endpoint with various scenarios, these errors were addressed and resulting in a more robust API.
+
 ---
 
 ## REST conformance
