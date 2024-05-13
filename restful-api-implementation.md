@@ -67,10 +67,10 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |       Single Chat       |        /chats/:id         |        Get, update, or delete a specific chat        |    GET, PUT, DELETE    |     Yes     |
 |         Groups          |          /group           |                   Group management                   | GET, POST, PUT, DELETE |     Yes     |
 |      Single Group       |        /group/:id         |       Get, update, or delete a specific group        |    GET, PUT, DELETE    |     Yes     |
-|    Messages in group    |   /group/:id/messages/    |             Message management of group              |   GET, POST, DELETE    |     Yes     |
+|    Messages in group    |   /group/:id/messages/    |            Message management of a group             |   GET, POST, DELETE    |     Yes     |
 | Single Message in group | /group/:id/messages/:m_id | Get, update, or delete a specific message in a group |    GET, PUT, DELETE    |     Yes     |
-|    Messages in chat     |    /chat/:id/messages/    |             Message management of group              |   GET, POST, DELETE    |     Yes     |
-| Single Message in chat  | /chat/:id/messages/:m_id  | Get, update, or delete a specific message in a group |    GET, PUT, DELETE    |     Yes     |
+|    Messages in chat     |    /chat/:id/messages/    |             Message management of a chat             |   GET, POST, DELETE    |     Yes     |
+| Single Message in chat  | /chat/:id/messages/:m_id  | Get, update, or delete a specific message in a chat  |    GET, PUT, DELETE    |     Yes     |
 
 ---
 
