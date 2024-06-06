@@ -150,7 +150,8 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
-:pencil2: <em>The chosen mediatype is  </em>
+:pencil2: <em>The chosen mediatype is application/hal+json (Hypertext Application Language (HAL) with JSON format). The reason we went with application/hal+json is that our API need a simple and consistent way to link between resources. In addition to the Hypermedia Controls it provides as it provides both Navigation and Discoverability. HAL allows you to embed hyperlinks within your API responses, making it easy to navigate between related resources. For example, in our application, a message resource can include links to the user who sent it, the chat group it belongs to, and any attachments. <br>
+maz  </em>
 
 ---
 
