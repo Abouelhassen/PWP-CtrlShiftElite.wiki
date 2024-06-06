@@ -150,8 +150,8 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 
 ---
 
-:pencil2: <em>The chosen mediatype is application/hal+json (Hypertext Application Language (HAL) with JSON format). The reason we went with application/hal+json is that our API need a simple and consistent way to link between resources. In addition to the Hypermedia Controls it provides as it provides both Navigation and Discoverability. HAL allows you to embed hyperlinks within your API responses, making it easy to navigate between related resources. For example, in our application, a message resource can include links to the user who sent it, the chat group it belongs to, and any attachments. <br>
-  </em>
+:pencil2: <em>The chosen mediatype is application/json. This mediatype was chosen due to its simplicity and flexibility. And for our application it provides a human-readable format and it is very easy in debugging. It has many key benefits in our context, as it provides real-time communication through efficient data exchange due to JSON's lightweight nature and simplicity for real-time events. In addition, it provides flexbile data representation which we require in our application to represent complex nested structures such as messages with nested attachments. Also, it provides ways representation of dynamic data structures accommodating varying message types such as text, image and video. application/json also helped us in terms of ease of development and maintenance. Choosing application/json for our chatting API provides numerous advantages, including simplicity, efficiency, and wide compatibility. These benefits madfe application/json a practical and effective choice for developing and maintaining our chatting API. <br>
+ Here is a list of custom link relations our API uses: authenticate,  </em>
 
 ---
 
