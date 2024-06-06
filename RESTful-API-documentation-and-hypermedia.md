@@ -151,7 +151,26 @@ Declare your chosen mediatype, and provide your reasoning for choosing that medi
 ---
 
 :pencil2: <em>The chosen mediatype is application/json. This mediatype was chosen due to its simplicity and flexibility. And for our application it provides a human-readable format and it is very easy in debugging. It has many key benefits in our context, as it provides real-time communication through efficient data exchange due to JSON's lightweight nature and simplicity for real-time events. In addition, it provides flexbile data representation which we require in our application to represent complex nested structures such as messages with nested attachments. Also, it provides ways representation of dynamic data structures accommodating varying message types such as text, image and video. application/json also helped us in terms of ease of development and maintenance. Choosing application/json for our chatting API provides numerous advantages, including simplicity, efficiency, and wide compatibility. These benefits madfe application/json a practical and effective choice for developing and maintaining our chatting API. <br>
- Here is a list of custom link relations our API uses: authenticate,  </em>
+ Here is a list of custom link relations our API uses (that are not in the IANA standard): authenticate, authenticated, login, signup, users-all, chats-all, messages-all, belong, groups-all. <br>
+authenticate: is used to represent a link that provides a way to authenticate a user or client. This link relation is not part of the standard IANA link relations but is defined in our API to allow the client to perform authentication. It involves submitting credentials to obtain an authentication session.<br>
+authenticated: The "authenticated" link relation points to resources or endpoints that are available only to users who have successfully authenticated. It helps to guide clients on what actions or resources they can access once they are authenticated.<br>
+login: The "login" link relation points to a resource or endpoint where the client can perform the login operation. This involves sending a POST request with authentication details to obtain access.<br>
+
+signup: The "signup" custom link relation  represents a link to an endpoint where users can register or create a new account. This custom link relation is manually defined to provide a clear way for clients to perform the signup action.<br>
+
+users-all: The "users-all" custom link relation in our hypermedia API is used to represent a link to an endpoint that provides access to a collection of all user resources within the application. This custom link relation is defined to provide a clear and explicit way for clients to retrieve the complete list of users.<br>
+
+chats-all:The "chats-all" custom link relation in our hypermedia API is used to represent a link to an endpoint that provides access to a collection of all chat resources within the application. This custom link relation is defined to provide a clear and explicit way for clients to retrieve the complete list of chats. <br>
+
+messages-all:The "messages-all" custom link relation in our hypermedia API is used to represent a link to an endpoint that provides access to a collection of all message resources within the application. This custom link relation is defined to provide a clear and explicit way for clients to retrieve the complete list of messages.<br>
+
+belong: The "belong" link relation points to a parent or container resource to which the current resource belongs. This is useful for indicating hierarchical structures or membership relationships within our API as in the case of messages belonging to a single chat. The "belong" custom link relation was chosen over the standard IANA "item" relation because "belong" indicates that a resource can be associated with multiple resources simultaneously. In contrast, "item" suggests that the resource is a part of or an item within a single parent resource. <br> 
+
+group-all: The "group-all" custom link relation in our hypermedia API is used to represent a link to an endpoint that provides access to a collection of all group resources within the application. This custom link relation is defined to provide a clear and explicit way for clients to retrieve the complete list of groups. <br>
+
+
+
+</em>
 
 ---
 
